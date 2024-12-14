@@ -4,11 +4,11 @@ This plugin detects when a SA-MP server crashes due to some unhandled exception 
 Made with: C++, CMake, CTest
 
 # [JIT](https://github.com/Foundation-PAWN/samp-plugin-jit-backup/releases)
-An implementation of a just-in-time (JIT) compiler for the [Pawn programming language](http://web.archive.org/web/20200910053325/https://www.compuphase.com/pawn/pawn.htm), which is used for scripting in SA-MP.
+An implementation of a just-in-time (JIT) compiler for the Pawn programming language, which is used for scripting in SA-MP.
 
 Basically this plugin replaces the default VM interpreter with its own function that compiles Pawn bytecode (P-code) into native machine code at runtime and executes it. This can speed up the script execution significantly.
 
-Made with: C++, x86 assembly, [asmjit](http://web.archive.org/web/20200910053325/https://github.com/asmjit/asmjit), CMake, CTest
+Made with: C++, x86 assembly, asmjit, CMake, CTest
 
 # [Profiler](https://github.com/Foundation-PAWN/samp-plugin-profiler-backup/releases)
 Profiler allows a script developer to measure how much time is spent in each function of a script and helps analyze and optimize the code based on provided results.
