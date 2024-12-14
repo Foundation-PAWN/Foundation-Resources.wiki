@@ -1,4 +1,4 @@
-# CrashDetect
+# [crashdetect](https://github.com/AmyrAhmady/samp-plugin-crashdetect)
 This plugin detects when a SA-MP server crashes due to some unhandled exception and prints a stack trace along with other debugging information that can help locate and fix the issue. Additionally it detects runtime errors that occur in the Pawn virtual machine (AMX).
 
 Made with: C++, CMake, CTest
@@ -22,19 +22,13 @@ GDK is a library that provides a C/C++ API for writing scripts (gamemodes) for S
 
 Made with: C, C++, CMake, Python, Python Lex-Yacc (PLY)
 
-# amx_assembly
+# [amx_assembly](https://github.com/Foundation-PAWN/amx_assembly-backup/releases)
 Some interesting low-level hacks that one can do with the AMX assembly language in SA-MP: reading/writing arbitrary memory outside of the VM, executing native assembly code and more.
 
 Made with: Pawn
 
-# rcon
+# [rcon](https://github.com/Foundation-PAWN/samp-rcon-backup/releases)
 
 A re-implementation of the rcon.exe program (remote server console software) that comes with SA-MP. It’s a CLI program that can be used to send RCON commands to a SA-MP server via UDP. Unlike rcon.exe it’s cross-platform, so in addition to Windows it also works on Linux and macOS.
 
 Made with: C++, Boost
-
-# qawno
-
-A simple code editor for the Pawn programming language. It’s written in Qt (C++), has syntax highlighting and built-in compiler support.
-
-Made with: C++, Qt
