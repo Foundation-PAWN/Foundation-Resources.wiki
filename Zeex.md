@@ -22,11 +22,6 @@ GDK is a library that provides a C/C++ API for writing scripts (gamemodes) for S
 
 Made with: C, C++, CMake, Python, Python Lex-Yacc (PLY)
 
-# pawn compiler
-An effort to patch the Pawn compiler used in SA-MP and port it to other operating systesm besides Windows, e.g. Linux and macOS.
-
-Made with: C, CMake/CTest
-
 # amx_assembly
 Some interesting low-level hacks that one can do with the AMX assembly language in SA-MP: reading/writing arbitrary memory outside of the VM, executing native assembly code and more.
 
