@@ -22,7 +22,7 @@ GDK is a library that provides a C/C++ API for writing scripts (gamemodes) for S
 
 Made with: C, C++, CMake, Python, Python Lex-Yacc (PLY)
 
-# pawn
+# pawn compiler
 An effort to patch the Pawn compiler used in SA-MP and port it to other operating systesm besides Windows, e.g. Linux and macOS.
 
 Made with: C, CMake/CTest
